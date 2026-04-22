@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Drum Kit</title>
+    <link rel="stylesheet" href="style.css">
+     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+   
+</head>
+
+<body>
+    <body>
+    <!-- ANIMATED BG -->
+    <div class="bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <section class="hero">
+        <div class="badge">
+          <span class="pulse"></span>
+          Soundboards
+        </div>
+
+        <h1>Interactive Keyboard Drum Kit</h1>
+        <p>
+         Turn your laptop keyboard into a musical instrument.
+        </p>
+      </section>
+
+
+<div class="keys">
+  <div class="row">
+    <div data-key="81" class="key"><kbd>Q</kbd><span class="sound">CRASH</span></div>
+    <div data-key="87" class="key"><kbd>W</kbd><span class="sound">TOM-HIGH</span></div>
+    <div data-key="69" class="key"><kbd>E</kbd><span class="sound">TOM-MID</span></div>
+    <div data-key="82" class="key"><kbd>R</kbd><span class="sound">TOM-LOW</span></div>
+    <div data-key="84" class="key"><kbd>T</kbd><span class="sound">RIDE</span></div>
+    <div data-key="89" class="key"><kbd>Y</kbd><span class="sound">COWBELL</span></div>
+    <div data-key="85" class="key"><kbd>U</kbd><span class="sound">SHAKER</span></div>
+    <div data-key="73" class="key"><kbd>I</kbd><span class="sound">TAMBOURINE</span></div>
+    <div data-key="79" class="key"><kbd>O</kbd><span class="sound">CONGA</span></div>
+    <div data-key="80" class="key"><kbd>P</kbd><span class="sound">BONGO</span></div>
+  </div>
+
+  <div class="row">
+    <div data-key="65" class="key"><kbd>A</kbd><span class="sound">CLAP</span></div>
+    <div data-key="83" class="key"><kbd>S</kbd><span class="sound">HIHAT</span></div>
+    <div data-key="68" class="key"><kbd>D</kbd><span class="sound">KICK</span></div>
+    <div data-key="70" class="key"><kbd>F</kbd><span class="sound">SNARE</span></div>
+    <div data-key="71" class="key"><kbd>G</kbd><span class="sound">OPEN-HAT</span></div>
+    <div data-key="72" class="key"><kbd>H</kbd><span class="sound">RIMSHOT</span></div>
+    <div data-key="74" class="key"><kbd>J</kbd><span class="sound">REVERSE</span></div>
+    <div data-key="75" class="key"><kbd>K</kbd><span class="sound">SNAP</span></div>
+    <div data-key="76" class="key"><kbd>L</kbd><span class="sound">LASER</span></div>
+  </div>
+
+  <div class="row">
+    <div data-key="90" class="key"><kbd>Z</kbd><span class="sound">SUB-BASS</span></div>
+    <div data-key="88" class="key"><kbd>X</kbd><span class="sound">CHIRP</span></div>
+    <div data-key="67" class="key"><kbd>C</kbd><span class="sound">WHISTLE</span></div>
+    <div data-key="86" class="key"><kbd>V</kbd><span class="sound">SCRATCH</span></div>
+    <div data-key="66" class="key"><kbd>B</kbd><span class="sound">BEATBOX</span></div>
+    <div data-key="78" class="key"><kbd>N</kbd><span class="sound">808-KICK</span></div>
+    <div data-key="77" class="key"><kbd>M</kbd><span class="sound">FX-RISER</span></div>
+  </div>
+</div>
+
+<audio data-key="81" src="sounds/crash.wav"></audio>
+  <audio data-key="87" src="sounds/tom-high.wav"></audio>
+  <audio data-key="69" src="sounds/tom-mid.wav"></audio>
+  <audio data-key="82" src="sounds/tom-low.wav"></audio>
+  <audio data-key="84" src="sounds/ride.wav"></audio>
+  <audio data-key="89" src="sounds/cowbell.wav"></audio>
+  <audio data-key="85" src="sounds/shaker.wav"></audio>
+  <audio data-key="73" src="sounds/tambourine.wav"></audio>
+  <audio data-key="79" src="sounds/conga.wav"></audio>
+  <audio data-key="80" src="sounds/bongo.wav"></audio>
+
+  <audio data-key="65" src="sounds/clap.wav"></audio>
+  <audio data-key="83" src="sounds/hihat.wav"></audio>
+  <audio data-key="68" src="sounds/kick.wav"></audio>
+  <audio data-key="70" src="sounds/snare.wav"></audio>
+  <audio data-key="71" src="sounds/openhat.wav"></audio>
+  <audio data-key="72" src="sounds/rimshot.wav"></audio>
+  <audio data-key="74" src="sounds/reverse.wav"></audio>
+  <audio data-key="75" src="sounds/snap.wav"></audio>
+  <audio data-key="76" src="sounds/laser.wav"></audio>
+
+  <audio data-key="90" src="sounds/subbass.wav"></audio>
+  <audio data-key="88" src="sounds/chirp.wav"></audio>
+  <audio data-key="67" src="sounds/whistle.wav"></audio>
+  <audio data-key="86" src="sounds/scratch.wav"></audio>
+  <audio data-key="66" src="sounds/beatbox.wav"></audio>
+  <audio data-key="78" src="sounds/808.wav"></audio>
+  <audio data-key="77" src="sounds/riser.wav"></audio>
+
+ <script src="script.js"></script>
+</body>
+</html>
